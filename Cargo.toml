@@ -1,0 +1,13 @@
+[package]
+name = "brushfyre"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+iroh = { version = "1.0.0", features = ["platform-verifier", "qlog", "test-utils"] }
+iroh-blobs = { version = "0.103.0", features = ["metrics"] }
+iroh-docs = "0.101.0"
+iroh-gossip = { version = "0.101.0", features = ["examples", "rpc", "rpc-tls-ring", "simulator"] }
+
+[profile.release]
+lto = "thin"
