@@ -405,6 +405,7 @@ dependencies = [
  "iroh-blobs",
  "iroh-docs",
  "iroh-gossip",
+ "iroh-relay",
 ]
 
 [[package]]
