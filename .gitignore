@@ -22,6 +22,7 @@ target
 *~
 *.tmp
 *.bak
+.env
 
 # Added by cargo
 
